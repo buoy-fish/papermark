@@ -168,7 +168,7 @@
     "transliteration": "^2.6.1",
     "ts-pattern": "^5.9.0",
     "tus-js-client": "^4.3.1",
-    "ua-parser-js": "^1.0.41",
+    "ua-parser-js": "^1.0.42",
     "unsend": "^1.5.1",
     "use-debounce": "^10.1.1",
     "use-stick-to-bottom": "^1.1.4",
